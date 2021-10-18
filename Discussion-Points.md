@@ -3,9 +3,9 @@ Points for discussion (if you have input on these subjects or other questions pl
 [[Dependency Management]]
 
 
-Trade off of developer vs runtime
----------------------------------
-Is the best approach to have a lean runtime container and full-fat developer container? DLS have recently decided switch from this to using a single developer container for both runtime and dev. This means that it is very easy to debug IOCs in place and it simplifies image build and management. It costs more RAM but IOCs tend to share most of the base layers so this should be minimised.
+[[Trade off of developer vs runtime]]
+
+
 
 Handling GUI (EPICS)
 --------------------
