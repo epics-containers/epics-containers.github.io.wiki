@@ -1,4 +1,4 @@
-Points for discussion (if you have input on these subjects please add a wiki page)
+Points for discussion (if you have input on these subjects or other questions please add a wiki page)
 
 Dependency Management
 ---------------------
