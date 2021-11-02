@@ -1,4 +1,7 @@
-Points for discussion (if you have input on these subjects or other questions please add a wiki page)
+UPDATE: please go here for discussion points:
+https://github.com/epics-containers/epics-containers.github.io/discussions
+
+These pages may be used to write up conclusions from the discussion forum.
 
 [[Dependency Management]]
 -------------------------
